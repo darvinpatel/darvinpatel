@@ -86,41 +86,41 @@ Sunday                   883 commits         ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               12 hrs 23 mins      ███████████░░░░░░░░░░░░░░   44.42 % 
-Other                    7 hrs               ██████░░░░░░░░░░░░░░░░░░░   25.11 % 
-Bash                     3 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.66 % 
-Markdown                 2 hrs 6 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.53 % 
-Text                     57 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.44 % 
+TypeScript               8 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   37.84 % 
+Other                    7 hrs 35 mins       █████████░░░░░░░░░░░░░░░░   35.01 % 
+Bash                     2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.19 % 
+Markdown                 1 hr 19 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.14 % 
+JSON                     34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
 
 🔥 Editors: 
-Cursor                   16 hrs 33 mins      ███████████████░░░░░░░░░░   59.30 % 
-Grok Bot                 9 hrs 48 mins       █████████░░░░░░░░░░░░░░░░   35.14 % 
-Claude Code              1 hr 21 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.85 % 
-Cursor Agent             11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
+Cursor                   12 hrs 28 mins      ██████████████░░░░░░░░░░░   57.56 % 
+Grok Bot                 8 hrs 7 mins        █████████░░░░░░░░░░░░░░░░   37.47 % 
+Claude Code              44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.40 % 
+Cursor Agent             20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 27 hrs 20 mins (97.94%)
+⏱ AI Coding Time: 21 hrs 8 mins (97.55%)
 
-✍️ 5,609 lines written by AI, 6 lines written by hand (99.89% AI-written)
+✍️ 10,597 lines written by AI, 4 lines written by hand (99.96% AI-written)
 
-🔤 1,709,805 Input Tokens, 254,837 Output Tokens
+🔤 2,658,589 Input Tokens, 407,666 Output Tokens
 
-💵 $27.02 Estimated AI Cost This Week
+💵 $36.90 Estimated AI Cost This Week
 
-🧠 71 AI Sessions, 453 AI Prompts
+🧠 71 AI Sessions, 355 AI Prompts
 
-Default                  5,033 lines         ██████████████████████░░░   87.55 % 
-Opus                     382 lines           ██░░░░░░░░░░░░░░░░░░░░░░░   06.64 % 
-Grok                     334 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
+Opus                     5,455 lines         █████████████░░░░░░░░░░░░   50.40 % 
+Default                  5,048 lines         ████████████░░░░░░░░░░░░░   46.64 % 
+Grok                     320 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.89% of written lines came from AI
-📝 Concise Prompter — average 269 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 0.16% of changed lines were hand-edited
+🤖 AI-Driven — 99.96% of written lines came from AI
+📝 Concise Prompter — average 416 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 0.05% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -140,7 +140,7 @@ CSS                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/darvinpatel/darvinpatel/main/assets/bar_graph.png)
 
 
- Last Updated on 11/12/2026 12:38:58 UTC
+ Last Updated on 12/12/2026 12:49:20 UTC
 <!--END_SECTION:waka-->
 
 ---
