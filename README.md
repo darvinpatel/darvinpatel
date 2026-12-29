@@ -45,15 +45,15 @@ I take ownership end-to-end — from architecture and implementation to testing 
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-457%20hrs%2053%20mins-blue?style=flat-square)
+![Code Time](http://img.shields.io/badge/Code%20Time-460%20hrs%202%20mins-blue?style=flat-square)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-399%20hrs%2018%20mins-blue?style=flat-square)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-401%20hrs%2028%20mins-blue?style=flat-square)
 
 **🐱 My GitHub Data** 
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 377 Contributions in the Year 2026
+> 🏆 381 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -64,21 +64,21 @@ I take ownership end-to-end — from architecture and implementation to testing 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                310 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
-🌆 Daytime                1128 commits        █████████████░░░░░░░░░░░░   51.39 % 
-🌃 Evening                696 commits         ████████░░░░░░░░░░░░░░░░░   31.71 % 
-🌙 Night                  61 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
+🌞 Morning                312 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
+🌆 Daytime                1130 commits        █████████████░░░░░░░░░░░░   51.22 % 
+🌃 Evening                700 commits         ████████░░░░░░░░░░░░░░░░░   31.73 % 
+🌙 Night                  64 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   137 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.24 % 
-Tuesday                  130 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.92 % 
-Wednesday                417 commits         █████░░░░░░░░░░░░░░░░░░░░   19.00 % 
-Thursday                 170 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
-Friday                   466 commits         █████░░░░░░░░░░░░░░░░░░░░   21.23 % 
-Saturday                 432 commits         █████░░░░░░░░░░░░░░░░░░░░   19.68 % 
-Sunday                   443 commits         █████░░░░░░░░░░░░░░░░░░░░   20.18 % 
+Monday                   137 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.21 % 
+Tuesday                  138 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
+Wednesday                417 commits         █████░░░░░░░░░░░░░░░░░░░░   18.90 % 
+Thursday                 170 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.71 % 
+Friday                   469 commits         █████░░░░░░░░░░░░░░░░░░░░   21.26 % 
+Saturday                 432 commits         █████░░░░░░░░░░░░░░░░░░░░   19.58 % 
+Sunday                   443 commits         █████░░░░░░░░░░░░░░░░░░░░   20.08 % 
 ```
 
 
@@ -86,43 +86,42 @@ Sunday                   443 commits         █████░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               8 hrs 31 mins       █████████░░░░░░░░░░░░░░░░   35.52 % 
-Other                    4 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.86 % 
-YAML                     3 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.66 % 
-Text                     2 hrs 48 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.70 % 
-Bash                     1 hr 26 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
+TypeScript               8 hrs 3 mins        ██████████░░░░░░░░░░░░░░░   41.87 % 
+Text                     2 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.69 % 
+Other                    2 hrs 20 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
+YAML                     2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.45 % 
+Markdown                 1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
 
 🔥 Editors: 
-Cursor                   19 hrs 53 mins      █████████████████████░░░░   82.80 % 
-Grok Bot                 2 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
-Claude Code              1 hr 58 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.21 % 
-Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Cursor                   17 hrs 55 mins      ███████████████████████░░   93.19 % 
+Claude Code              1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
+Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 hrs 11 mins (96.53%)
+⏱ AI Coding Time: 18 hrs 32 mins (96.44%)
 
-✍️ 5,531 lines written by AI, 13 lines written by hand (99.77% AI-written)
+✍️ 4,457 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 3,059,900 Input Tokens, 338,703 Output Tokens
+🔤 2,508,407 Input Tokens, 303,718 Output Tokens
 
-💵 $33.96 Estimated AI Cost This Week
+💵 $27.76 Estimated AI Cost This Week
 
-🧠 58 AI Sessions, 235 AI Prompts
+🧠 45 AI Sessions, 162 AI Prompts
 
-DeepSeek                 2,231 lines         ██████████░░░░░░░░░░░░░░░   41.18 % 
-Zai                      1,230 lines         ██████░░░░░░░░░░░░░░░░░░░   22.70 % 
-Opus                     1,037 lines         █████░░░░░░░░░░░░░░░░░░░░   19.14 % 
-Deepseek-V41-Flash       884 lines           ████░░░░░░░░░░░░░░░░░░░░░   16.32 % 
-Grok                     33 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
+DeepSeek                 2,013 lines         ████████████░░░░░░░░░░░░░   46.76 % 
+Zai                      1,230 lines         ███████░░░░░░░░░░░░░░░░░░   28.57 % 
+Opus                     1,026 lines         ██████░░░░░░░░░░░░░░░░░░░   23.83 % 
+Grok                     33 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
+Default                  3 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.77% of written lines came from AI
-📝 Concise Prompter — average 387 characters per prompt
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 426 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 0.26% of changed lines were hand-edited
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -142,7 +141,7 @@ Astro                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/darvinpatel/darvinpatel/main/assets/bar_graph.png)
 
 
- Last Updated on 28/12/2026 03:45:52 UTC
+ Last Updated on 29/12/2026 05:10:57 UTC
 <!--END_SECTION:waka-->
 
 ---
