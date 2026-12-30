@@ -45,9 +45,9 @@ I take ownership end-to-end — from architecture and implementation to testing 
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-460%20hrs%202%20mins-blue?style=flat-square)
+![Code Time](http://img.shields.io/badge/Code%20Time-468%20hrs-blue?style=flat-square)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-401%20hrs%2028%20mins-blue?style=flat-square)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-409%20hrs%2027%20mins-blue?style=flat-square)
 
 **🐱 My GitHub Data** 
 
@@ -86,40 +86,40 @@ Sunday                   443 commits         █████░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               8 hrs 3 mins        ██████████░░░░░░░░░░░░░░░   41.87 % 
-Text                     2 hrs 26 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.69 % 
-Other                    2 hrs 20 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
-YAML                     2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.45 % 
-Markdown                 1 hr 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.13 % 
+TypeScript               12 hrs              █████████████░░░░░░░░░░░░   50.78 % 
+Text                     2 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.40 % 
+Markdown                 2 hrs 17 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.72 % 
+YAML                     2 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 % 
+JavaScript               46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
 
 🔥 Editors: 
-Cursor                   17 hrs 55 mins      ███████████████████████░░   93.19 % 
-Claude Code              1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
-Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Cursor                   23 hrs 11 mins      █████████████████████████   98.07 % 
+Claude Code              26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.89 % 
+Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 32 mins (96.44%)
+⏱ AI Coding Time: 23 hrs 15 mins (98.37%)
 
-✍️ 4,457 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 12,383 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 2,508,407 Input Tokens, 303,718 Output Tokens
+🔤 1,120,367 Input Tokens, 71,821 Output Tokens
 
-💵 $27.76 Estimated AI Cost This Week
+💵 $10.44 Estimated AI Cost This Week
 
-🧠 45 AI Sessions, 162 AI Prompts
+🧠 46 AI Sessions, 171 AI Prompts
 
-DeepSeek                 2,013 lines         ████████████░░░░░░░░░░░░░   46.76 % 
-Zai                      1,230 lines         ███████░░░░░░░░░░░░░░░░░░   28.57 % 
-Opus                     1,026 lines         ██████░░░░░░░░░░░░░░░░░░░   23.83 % 
-Grok                     33 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.77 % 
-Default                  3 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+DeepSeek                 7,953 lines         █████████████████████░░░░   85.25 % 
+Zai                      1,230 lines         ███░░░░░░░░░░░░░░░░░░░░░░   13.18 % 
+Opus                     110 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
+Grok                     33 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
+Default                  3 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 426 characters per prompt
+📝 Concise Prompter — average 245 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -141,7 +141,7 @@ Astro                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/darvinpatel/darvinpatel/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 05:10:57 UTC
+ Last Updated on 30/12/2026 04:00:40 UTC
 <!--END_SECTION:waka-->
 
 ---
