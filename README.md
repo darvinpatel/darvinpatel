@@ -47,13 +47,13 @@ I take ownership end-to-end — from architecture and implementation to testing 
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-471%20hrs%2039%20mins-blue?style=flat-square)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-413%20hrs%206%20mins-blue?style=flat-square)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-413%20hrs%2026%20mins-blue?style=flat-square)
 
 **🐱 My GitHub Data** 
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 385 Contributions in the Year 2026
+> 🏆 6 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -64,21 +64,21 @@ I take ownership end-to-end — from architecture and implementation to testing 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                328 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.33 % 
-🌆 Daytime                1174 commits        █████████████░░░░░░░░░░░░   51.29 % 
-🌃 Evening                723 commits         ████████░░░░░░░░░░░░░░░░░   31.59 % 
-🌙 Night                  64 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
+🌞 Morning                328 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.30 % 
+🌆 Daytime                1178 commits        █████████████░░░░░░░░░░░░   51.37 % 
+🌃 Evening                723 commits         ████████░░░░░░░░░░░░░░░░░   31.53 % 
+🌙 Night                  64 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
 ```
 📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   139 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.07 % 
-Tuesday                  139 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.07 % 
-Wednesday                433 commits         █████░░░░░░░░░░░░░░░░░░░░   18.92 % 
-Thursday                 182 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.95 % 
-Friday                   481 commits         █████░░░░░░░░░░░░░░░░░░░░   21.01 % 
-Saturday                 454 commits         █████░░░░░░░░░░░░░░░░░░░░   19.83 % 
-Sunday                   461 commits         █████░░░░░░░░░░░░░░░░░░░░   20.14 % 
+Monday                   139 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
+Tuesday                  139 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.06 % 
+Wednesday                433 commits         █████░░░░░░░░░░░░░░░░░░░░   18.88 % 
+Thursday                 182 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.94 % 
+Friday                   485 commits         █████░░░░░░░░░░░░░░░░░░░░   21.15 % 
+Saturday                 454 commits         █████░░░░░░░░░░░░░░░░░░░░   19.80 % 
+Sunday                   461 commits         █████░░░░░░░░░░░░░░░░░░░░   20.10 % 
 ```
 
 
@@ -86,41 +86,36 @@ Sunday                   461 commits         █████░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               14 hrs 37 mins      ███████████████░░░░░░░░░░   60.60 % 
-Text                     2 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.47 % 
-Markdown                 2 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   08.40 % 
-Bash                     56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
-YAML                     55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
+TypeScript               12 hrs 22 mins      ████████████████░░░░░░░░░   62.73 % 
+Text                     1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.79 % 
+Markdown                 1 hr 27 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.40 % 
+Bash                     56 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.77 % 
+Other                    48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
 
 🔥 Editors: 
-Cursor                   23 hrs 41 mins      █████████████████████████   98.12 % 
-Claude Code              26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.85 % 
-Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Cursor                   19 hrs 43 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 hrs 52 mins (98.89%)
+⏱ AI Coding Time: 19 hrs 43 mins (100.0%)
 
-✍️ 12,481 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 12,052 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 771,477 Input Tokens, 23,098 Output Tokens
+🔤 0 Input Tokens, 0 Output Tokens
 
-💵 $5.69 Estimated AI Cost This Week
+💵 $0.00 Estimated AI Cost This Week
 
-🧠 47 AI Sessions, 174 AI Prompts
+🧠 31 AI Sessions, 140 AI Prompts
 
-DeepSeek                 8,131 lines         █████████████████████░░░░   85.53 % 
-Zai                      1,230 lines         ███░░░░░░░░░░░░░░░░░░░░░░   12.94 % 
-Opus                     110 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
-Grok                     33 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.35 % 
-Default                  3 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+DeepSeek                 8,131 lines         ██████████████████████░░░   87.09 % 
+Zai                      1,205 lines         ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 245 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📝 Concise Prompter — average 273 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -141,7 +136,7 @@ Astro                    1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/darvinpatel/darvinpatel/main/assets/bar_graph.png)
 
 
- Last Updated on 31/12/2026 04:08:59 UTC
+ Last Updated on 01/01/2027 04:27:24 UTC
 <!--END_SECTION:waka-->
 
 ---
